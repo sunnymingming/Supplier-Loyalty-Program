@@ -1,0 +1,130 @@
+{
+  "suppliers": [
+    {
+      "id": "1",
+      "name": "Global Logistics Co.",
+      "performance": 98,
+      "onTimeDelivery": "99%",
+      "qualityRating": 4.9,
+      "status": "Premium",
+      "category": "Logistics",
+      "totalDeliveries": 1247,
+      "balance": "450",
+      "loyaltyTier": "Platinum",
+      "lastDelivery": "2026-06-07",
+      "deliveryHistory": [
+        { "date": "2026-06-07", "onTime": true, "items": 320 },
+        { "date": "2026-06-05", "onTime": true, "items": 285 },
+        { "date": "2026-06-03", "onTime": true, "items": 410 }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Quality Parts Ltd.",
+      "performance": 92,
+      "onTimeDelivery": "95%",
+      "qualityRating": 4.5,
+      "status": "Verified",
+      "category": "Manufacturing",
+      "totalDeliveries": 892,
+      "balance": "280",
+      "loyaltyTier": "Gold",
+      "lastDelivery": "2026-06-06",
+      "deliveryHistory": [
+        { "date": "2026-06-06", "onTime": true, "items": 150 },
+        { "date": "2026-06-04", "onTime": false, "items": 200 },
+        { "date": "2026-06-01", "onTime": true, "items": 175 }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Eco-Friendly Packaging",
+      "performance": 85,
+      "onTimeDelivery": "88%",
+      "qualityRating": 4.2,
+      "status": "Standard",
+      "category": "Packaging",
+      "totalDeliveries": 534,
+      "balance": "120",
+      "loyaltyTier": "Silver",
+      "lastDelivery": "2026-06-05",
+      "deliveryHistory": [
+        { "date": "2026-06-05", "onTime": true, "items": 90 },
+        { "date": "2026-06-02", "onTime": false, "items": 110 },
+        { "date": "2026-05-30", "onTime": true, "items": 85 }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Precision Tools Inc.",
+      "performance": 95,
+      "onTimeDelivery": "97%",
+      "qualityRating": 4.7,
+      "status": "Premium",
+      "category": "Tools & Equipment",
+      "totalDeliveries": 678,
+      "balance": "310",
+      "loyaltyTier": "Gold",
+      "lastDelivery": "2026-06-08",
+      "deliveryHistory": [
+        { "date": "2026-06-08", "onTime": true, "items": 45 },
+        { "date": "2026-06-06", "onTime": true, "items": 62 },
+        { "date": "2026-06-04", "onTime": true, "items": 38 }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Swift Delivery Services",
+      "performance": 89,
+      "onTimeDelivery": "91%",
+      "qualityRating": 4.3,
+      "status": "Standard",
+      "category": "Courier",
+      "totalDeliveries": 421,
+      "balance": "75",
+      "loyaltyTier": "Bronze",
+      "lastDelivery": "2026-06-04",
+      "deliveryHistory": [
+        { "date": "2026-06-04", "onTime": true, "items": 220 },
+        { "date": "2026-06-02", "onTime": false, "items": 180 },
+        { "date": "2026-05-29", "onTime": true, "items": 195 }
+      ]
+    }
+  ],
+  "analytics": {
+    "redemptionRate": "14%",
+    "avgPerformance": "92%",
+    "totalRewardsIssued": "1235",
+    "totalRedeemed": "173",
+    "trends": [
+      { "month": "Jan", "performance": 85, "deliveries": 420, "tokensIssued": 180 },
+      { "month": "Feb", "performance": 88, "deliveries": 445, "tokensIssued": 195 },
+      { "month": "Mar", "performance": 87, "deliveries": 410, "tokensIssued": 170 },
+      { "month": "Apr", "performance": 92, "deliveries": 480, "tokensIssued": 210 },
+      { "month": "May", "performance": 90, "deliveries": 465, "tokensIssued": 200 },
+      { "month": "Jun", "performance": 95, "deliveries": 510, "tokensIssued": 260 }
+    ],
+    "qualityBreakdown": [
+      { "tier": "Premium", "count": 2, "avgRating": 4.8 },
+      { "tier": "Verified", "count": 1, "avgRating": 4.5 },
+      { "tier": "Standard", "count": 2, "avgRating": 4.25 }
+    ],
+    "tokenDistribution": [
+      { "supplier": "Global Logistics Co.", "balance": 450 },
+      { "supplier": "Precision Tools Inc.", "balance": 310 },
+      { "supplier": "Quality Parts Ltd.", "balance": 280 },
+      { "supplier": "Eco-Friendly Packaging", "balance": 120 },
+      { "supplier": "Swift Delivery Services", "balance": 75 }
+    ],
+    "recentTransactions": [
+      { "id": 1, "type": "REWARD", "supplier": "Global Logistics Co.", "amount": "50", "date": "2026-06-08" },
+      { "id": 2, "type": "REDEEM", "supplier": "Quality Parts Ltd.", "amount": "20", "date": "2026-06-07" },
+      { "id": 3, "type": "REWARD", "supplier": "Eco-Friendly Packaging", "amount": "10", "date": "2026-06-07" },
+      { "id": 4, "type": "REWARD", "supplier": "Precision Tools Inc.", "amount": "30", "date": "2026-06-08" },
+      { "id": 5, "type": "REWARD", "supplier": "Swift Delivery Services", "amount": "15", "date": "2026-06-06" },
+      { "id": 6, "type": "REDEEM", "supplier": "Global Logistics Co.", "amount": "25", "date": "2026-06-05" },
+      { "id": 7, "type": "REWARD", "supplier": "Quality Parts Ltd.", "amount": "40", "date": "2026-06-04" },
+      { "id": 8, "type": "REWARD", "supplier": "Precision Tools Inc.", "amount": "35", "date": "2026-06-03" }
+    ]
+  }
+}
